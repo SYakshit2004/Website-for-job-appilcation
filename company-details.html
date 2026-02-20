@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Details</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* Navbar */
+.navbar {
+    background: #1e3a8a;
+    color: white;
+    padding: 15px 30px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Back Button */
+.back-container {
+    padding: 20px 60px;
+}
+
+.back-btn {
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Company Section */
+section {
+    padding: 60px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<nav class="navbar">
+    CareerSphere
+</nav>
+
+<div class="back-container">
+    <a href="companies.html" class="back-btn">← Back to Companies</a>
+</div>
+
+<section>
+    <h2 id="companyName"></h2>
+    <p>Open positions available. Apply from Jobs page.</p>
+</section>
+
+<script>
+// Get company name from URL
+const params = new URLSearchParams(window.location.search);
+const name = params.get("name");
+
+// Display company name
+if(name){
+    document.getElementById("companyName").innerText = name.toUpperCase();
+} else {
+    document.getElementById("companyName").innerText = "COMPANY DETAILS";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Companies - CareerSphere</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">CareerSphere</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="companies.html" class="active">Companies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+
+<!-- HERO -->
+<section class="company-hero">
+    <div class="hero-content">
+        <h1>Explore Top Hiring Companies</h1>
+        <p>Find opportunities from leading global organizations</p>
+    </div>
+</section>
+
+<!-- SEARCH -->
+<section class="company-search-section">
+    <div class="search-box">
+        <input type="text" id="companySearch" 
+        placeholder="🔍 Search Company..." 
+        onkeyup="searchCompany()">
+    </div>
+</section>
+
+<!-- COMPANY GRID -->
+<section class="companies-section">
+    <div class="company-grid">
+        
+
+        <!-- Company Card -->
+        <div class="company-card" onclick="openCompany('google')">
+            <div class="company-icon google">G</div>
+            <h3>Google</h3>
+            <p>Software • Cloud • AI</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('microsoft')">
+            <div class="company-icon microsoft">M</div>
+            <h3>Microsoft</h3>
+            <p>Cloud & Enterprise</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('amazon')">
+            <div class="company-icon amazon">A</div>
+            <h3>Amazon</h3>
+            <p>E-Commerce • AWS</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('meta')">
+            <div class="company-icon meta">M</div>
+            <h3>Meta</h3>
+            <p>Social Media</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('apple')">
+            <div class="company-icon apple">A</div>
+            <h3>Apple</h3>
+            <p>Devices & Software</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('netflix')">
+            <div class="company-icon netflix">N</div>
+            <h3>Netflix</h3>
+            <p>Streaming</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('tesla')">
+            <div class="company-icon tesla">T</div>
+            <h3>Tesla</h3>
+            <p>Electric Vehicles</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('adobe')">
+            <div class="company-icon adobe">A</div>
+            <h3>Adobe</h3>
+            <p>Creative Software</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('ibm')">
+            <div class="company-icon ibm">I</div>
+            <h3>IBM</h3>
+            <p>Consulting & AI</p>
+        </div>
+
+        <div class="company-card" onclick="openCompany('oracle')">
+            <div class="company-icon oracle">O</div>
+            <h3>Oracle</h3>
+            <p>Database & Cloud</p>
+        </div>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+window.location.href = "company-details.html";
+</body>
+</html>

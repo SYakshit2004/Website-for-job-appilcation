@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Applications - CareerConnect</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">CareerConnect <span>Pro</span></div>
+    <div class="nav-links">
+        <a href="jobs.html">Jobs</a>
+        <a href="applications.html" class="active">Applications</a>
+        <a href="dashboard.html">Dashboard</a>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<section class="applications-header">
+    <h1>My Applications</h1>
+    <p>Track the status of your job applications</p>
+</section>
+
+<!-- APPLICATION LIST -->
+<section class="applications-section">
+    <div id="applicationsList" class="applications-grid"></div>
+</section>
+
+<script src="script.js"></script>
+
+<script>
+loadApplications();
+</script>
+
+</body>
+</html>

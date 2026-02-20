@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard - CareerConnect</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">CareerConnect <span>Pro</span></div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="companies.html">Companies</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </div>
+</nav>
+
+<section class="dashboard-section">
+    <div class="dashboard-card">
+        <h2>Welcome Back 🎉</h2>
+        <p id="welcomeUser"></p>
+
+        <div class="dashboard-buttons">
+            <a href="jobs.html" class="btn-primary">Browse Jobs</a>
+            <a href="profile.html" class="btn-secondary">View Profile</a>
+        </div>
+    </div>
+</section>
+
+<script>
+const user = JSON.parse(localStorage.getItem("careerUser"));
+if(user){
+    document.getElementById("welcomeUser").innerText = "Hello, " + user.name + " 👋";
+}
+
+function logout(){
+    localStorage.removeItem("isLoggedIn");
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

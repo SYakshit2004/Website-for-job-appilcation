@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jobs - CareerConnect Pro</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">CareerConnect <span>Pro</span></div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="applications.html">Applications</a>
+        <a href="profile.html">Profile</a>
+        <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+    </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="jobs-header">
+    <h1>Explore Opportunities</h1>
+    <p>Find the right job that matches your skills</p>
+</section>
+
+<!-- MAIN LAYOUT -->
+<section class="jobs-layout">
+
+    <!-- SIDEBAR FILTER -->
+    <div class="sidebar">
+        <h3>Filter Jobs</h3>
+
+        <input type="text" id="searchInput" placeholder="Search Job Title...">
+
+        <select id="salaryFilter">
+            <option value="all">All Salaries</option>
+            <option value="3">Above 3 LPA</option>
+            <option value="5">Above 5 LPA</option>
+            <option value="8">Above 8 LPA</option>
+            <option value="10">Above 10 LPA</option>
+            <option value="15">Above 15 LPA</option>
+        </select>
+
+        <button class="btn-primary" onclick="filterJobs()">Apply Filters</button>
+    </div>
+
+    <!-- JOB LIST -->
+    <div id="jobContainer" class="job-container">
+
+        <!-- Job Card -->
+        <div class="job-card" data-title="Software Developer" data-salary="12">
+            <h3>Software Developer</h3>
+            <p><strong>Company:</strong> Google</p>
+            <p><strong>Location:</strong> Bangalore</p>
+            <p class="salary">₹12 LPA</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+
+        <div class="job-card" data-title="Frontend Developer" data-salary="8">
+            <h3>Frontend Developer</h3>
+            <p><strong>Company:</strong> Microsoft</p>
+            <p><strong>Location:</strong> Hyderabad</p>
+            <p class="salary">₹8 LPA</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+
+        <div class="job-card" data-title="Data Analyst" data-salary="6">
+            <h3>Data Analyst</h3>
+            <p><strong>Company:</strong> Amazon</p>
+            <p><strong>Location:</strong> Pune</p>
+            <p class="salary">₹6 LPA</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+
+        <div class="job-card" data-title="Cloud Engineer" data-salary="15">
+            <h3>Cloud Engineer</h3>
+            <p><strong>Company:</strong> IBM</p>
+            <p><strong>Location:</strong> Chennai</p>
+            <p class="salary">₹15 LPA</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+
+        <div class="job-card" data-title="AI Engineer" data-salary="18">
+            <h3>AI Engineer</h3>
+            <p><strong>Company:</strong> Tesla</p>
+            <p><strong>Location:</strong> Remote</p>
+            <p class="salary">₹18 LPA</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
